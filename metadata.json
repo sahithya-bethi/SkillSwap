@@ -1,0 +1,6 @@
+{
+  "name": "Skills Swap",
+  "description": "Safe student-to-student skill exchange platform with AI matching, verified swap requests, collaborative notes, sketch pad, audio learning, and admin controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

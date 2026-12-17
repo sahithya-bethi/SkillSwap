@@ -1,0 +1,379 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Rahul Sharma",
+      "email": "rahul@student.edu",
+      "password_hash": "94e5533cad71a923afd25770183f4a821cd6e712e71d1b62c139647c3256f709",
+      "course": "Computer Science & Engineering",
+      "academic_year": "3rd Year",
+      "bio": "Enthusiastic about backend development and algorithms. Looking to build modern web frontends!",
+      "college": "National Institute of Technology",
+      "is_active": true,
+      "created_at": "2026-09-24T12:56:13.238Z",
+      "updated_at": "2026-09-24T12:56:13.238Z"
+    },
+    {
+      "id": 2,
+      "name": "Priya Patel",
+      "email": "priya@student.edu",
+      "password_hash": "f2bfae3570267fc89c8a799fa41fe276caddc044082b0e5f704fcddb44a76ce9",
+      "course": "Information Technology",
+      "academic_year": "3rd Year",
+      "bio": "Frontend enthusiast working with React & UI design. Eager to master Java and Data Structures.",
+      "college": "Institute of Engineering & Tech",
+      "is_active": true,
+      "created_at": "2026-09-24T12:56:13.238Z",
+      "updated_at": "2026-09-24T12:56:13.238Z"
+    },
+    {
+      "id": 3,
+      "name": "Stranger",
+      "email": "stranger@student.edu",
+      "password_hash": "2cc9f682f226d36f8313ba4213fd16065b156e0018d53fab1ca24cd7a8aeebfa",
+      "course": "Physics",
+      "academic_year": "1st Year",
+      "is_active": true,
+      "created_at": "2026-09-24T12:56:13.317Z",
+      "updated_at": "2026-09-24T12:56:13.317Z"
+    }
+  ],
+  "skills": [
+    {
+      "id": 1,
+      "name": "Java",
+      "category": "Computer Science & Software",
+      "created_at": "2026-09-24T12:56:13.238Z"
+    },
+    {
+      "id": 2,
+      "name": "Python",
+      "category": "Computer Science & Software",
+      "created_at": "2026-09-24T12:56:13.238Z"
+    },
+    {
+      "id": 3,
+      "name": "JavaScript",
+      "category": "Computer Science & Software",
+      "created_at": "2026-09-24T12:56:13.238Z"
+    },
+    {
+      "id": 4,
+      "name": "TypeScript",
+      "category": "Computer Science & Software",
+      "created_at": "2026-09-24T12:56:13.238Z"
+    },
+    {
+      "id": 5,
+      "name": "React",
+      "category": "Computer Science & Software",
+      "created_at": "2026-09-24T12:56:13.238Z"
+    },
+    {
+      "id": 6,
+      "name": "Node.js",
+      "category": "Computer Science & Software",
+      "created_at": "2026-09-24T12:56:13.238Z"
+    },
+    {
+      "id": 7,
+      "name": "HTML",
+      "category": "Computer Science & Software",
+      "created_at": "2026-09-24T12:56:13.238Z"
+    },
+    {
+      "id": 8,
+      "name": "CSS",
+      "category": "Computer Science & Software",
+      "created_at": "2026-09-24T12:56:13.238Z"
+    },
+    {
+      "id": 9,
+      "name": "Tailwind CSS",
+      "category": "Computer Science & Software",
+      "created_at": "2026-09-24T12:56:13.238Z"
+    },
+    {
+      "id": 10,
+      "name": "SQL",
+      "category": "Computer Science & Software",
+      "created_at": "2026-09-24T12:56:13.238Z"
+    },
+    {
+      "id": 11,
+      "name": "MySQL",
+      "category": "Computer Science & Software",
+      "created_at": "2026-09-24T12:56:13.238Z"
+    },
+    {
+      "id": 12,
+      "name": "MongoDB",
+      "category": "Computer Science & Software",
+      "created_at": "2026-09-24T12:56:13.238Z"
+    },
+    {
+      "id": 13,
+      "name": "Machine Learning",
+      "category": "Computer Science & Software",
+      "created_at": "2026-09-24T12:56:13.238Z"
+    },
+    {
+      "id": 14,
+      "name": "Deep Learning",
+      "category": "Computer Science & Software",
+      "created_at": "2026-09-24T12:56:13.238Z"
+    },
+    {
+      "id": 15,
+      "name": "Data Structures",
+      "category": "Computer Science & Software",
+      "created_at": "2026-09-24T12:56:13.238Z"
+    },
+    {
+      "id": 16,
+      "name": "Algorithms",
+      "category": "Computer Science & Software",
+      "created_at": "2026-09-24T12:56:13.238Z"
+    },
+    {
+      "id": 17,
+      "name": "Git & GitHub",
+      "category": "Computer Science & Software",
+      "created_at": "2026-09-24T12:56:13.238Z"
+    },
+    {
+      "id": 18,
+      "name": "Docker",
+      "category": "Computer Science & Software",
+      "created_at": "2026-09-24T12:56:13.238Z"
+    },
+    {
+      "id": 19,
+      "name": "Salesforce",
+      "category": "Computer Science & Software",
+      "created_at": "2026-09-24T12:56:13.238Z"
+    },
+    {
+      "id": 20,
+      "name": "C++",
+      "category": "Computer Science & Software",
+      "created_at": "2026-09-24T12:56:13.238Z"
+    },
+    {
+      "id": 21,
+      "name": "C#",
+      "category": "Computer Science & Software",
+      "created_at": "2026-09-24T12:56:13.238Z"
+    },
+    {
+      "id": 22,
+      "name": "Flutter",
+      "category": "Computer Science & Software",
+      "created_at": "2026-09-24T12:56:13.238Z"
+    },
+    {
+      "id": 23,
+      "name": "Android Studio",
+      "category": "Computer Science & Software",
+      "created_at": "2026-09-24T12:56:13.238Z"
+    },
+    {
+      "id": 24,
+      "name": "Cybersecurity",
+      "category": "Computer Science & Software",
+      "created_at": "2026-09-24T12:56:13.238Z"
+    },
+    {
+      "id": 25,
+      "name": "Data Science",
+      "category": "Computer Science & Software",
+      "created_at": "2026-09-24T12:56:13.238Z"
+    }
+  ],
+  "teach_skills": [
+    {
+      "id": 1,
+      "user_id": 1,
+      "skill_id": 1,
+      "proficiency_level": "Advanced",
+      "created_at": "2026-09-24T12:56:13.238Z"
+    },
+    {
+      "id": 2,
+      "user_id": 1,
+      "skill_id": 2,
+      "proficiency_level": "Advanced",
+      "created_at": "2026-09-24T12:56:13.238Z"
+    },
+    {
+      "id": 3,
+      "user_id": 2,
+      "skill_id": 5,
+      "proficiency_level": "Intermediate",
+      "created_at": "2026-09-24T12:56:13.238Z"
+    },
+    {
+      "id": 4,
+      "user_id": 2,
+      "skill_id": 7,
+      "proficiency_level": "Advanced",
+      "created_at": "2026-09-24T12:56:13.238Z"
+    }
+  ],
+  "learn_skills": [
+    {
+      "id": 1,
+      "user_id": 1,
+      "skill_id": 5,
+      "priority_level": "High",
+      "created_at": "2026-09-24T12:56:13.238Z"
+    },
+    {
+      "id": 2,
+      "user_id": 2,
+      "skill_id": 1,
+      "priority_level": "High",
+      "created_at": "2026-09-24T12:56:13.238Z"
+    }
+  ],
+  "swap_requests": [
+    {
+      "id": 1,
+      "sender_id": 1,
+      "receiver_id": 2,
+      "offered_skill": "Java",
+      "requested_skill": "React",
+      "message": "Hi Priya! I'd love to teach you Java OOP & Data Structures in exchange for React guidance.",
+      "status": "accepted",
+      "created_at": "2026-09-24T12:56:13.238Z",
+      "updated_at": "2026-09-24T12:56:13.238Z"
+    },
+    {
+      "id": 2,
+      "sender_id": 1,
+      "receiver_id": 3,
+      "offered_skill": "Java",
+      "requested_skill": "Physics",
+      "message": "Can we swap?",
+      "status": "accepted",
+      "created_at": "2026-09-24T12:56:13.317Z",
+      "responded_at": "2026-09-24T12:56:13.318Z"
+    }
+  ],
+  "messages": [
+    {
+      "id": 1,
+      "sender_id": 1,
+      "receiver_id": 2,
+      "swap_request_id": 1,
+      "content": "Hello Priya! Thanks for accepting the swap request. Shall we review Spring Boot & React basics?",
+      "is_read": true,
+      "created_at": "2026-09-24T12:56:13.238Z"
+    },
+    {
+      "id": 2,
+      "sender_id": 2,
+      "receiver_id": 1,
+      "swap_request_id": 1,
+      "content": "Hey Rahul! Excited to collaborate. I have prepared some initial notes on component state and hooks in our shared notebook.",
+      "is_read": true,
+      "created_at": "2026-09-24T12:56:13.238Z"
+    },
+    {
+      "id": 3,
+      "sender_id": 1,
+      "receiver_id": 2,
+      "swap_request_id": 1,
+      "content": "Hey Priya! Ready to swap Java and React?",
+      "is_read": false,
+      "created_at": "2026-09-24T12:56:13.319Z"
+    }
+  ],
+  "audio_messages": [],
+  "notebooks": [
+    {
+      "id": 1,
+      "creator_id": 2,
+      "partner_id": 1,
+      "swap_request_id": 1,
+      "title": "React Hooks & State Management Guide",
+      "content": "# React Key Concepts\n- useState: Local component state\n- useEffect: Lifecycle side-effects\n- Custom hooks for modular API consumption\n\nNext session: Redux Toolkit vs Context API.",
+      "tags": "react, hooks, state",
+      "updated_by": 2,
+      "created_at": "2026-09-24T12:56:13.238Z",
+      "updated_at": "2026-09-24T12:56:13.238Z"
+    },
+    {
+      "id": 2,
+      "creator_id": 1,
+      "partner_id": 2,
+      "swap_request_id": 1,
+      "title": "Spring Boot & React Architecture",
+      "content": "Client-server overview with REST endpoints.",
+      "tags": "react, spring",
+      "updated_by": 1,
+      "created_at": "2026-09-24T12:56:13.319Z",
+      "updated_at": "2026-09-24T12:56:13.319Z"
+    }
+  ],
+  "sketches": [
+    {
+      "id": 1,
+      "creator_id": 1,
+      "partner_id": 2,
+      "swap_request_id": 1,
+      "title": "MVC & REST Architecture Flow",
+      "image_data": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+      "created_at": "2026-09-24T12:56:13.238Z"
+    },
+    {
+      "id": 2,
+      "creator_id": 1,
+      "partner_id": 2,
+      "swap_request_id": 1,
+      "title": "Component Tree",
+      "image_data": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==",
+      "created_at": "2026-09-24T12:56:13.320Z"
+    }
+  ],
+  "reports": [],
+  "blocked_users": [],
+  "notifications": [
+    {
+      "id": 1,
+      "user_id": 1,
+      "sender_id": 2,
+      "type": "swap_accepted",
+      "title": "Swap Request Accepted! 🎉",
+      "message": "Priya Patel accepted your skill swap request for Java ⇄ React. Safe learning space unlocked!",
+      "link": "/requests",
+      "is_read": true,
+      "created_at": "2026-09-24T12:56:13.238Z"
+    }
+  ],
+  "admins": [
+    {
+      "id": 1,
+      "name": "Platform Administrator",
+      "email": "admin@skillsswap.edu",
+      "password_hash": "7b659cdd5564a86d8d2898aaf9b0741c9cbc7861ef5248c9ae54bbc740690ac7",
+      "role": "superadmin",
+      "created_at": "2026-09-24T12:56:13.238Z"
+    }
+  ],
+  "counters": {
+    "users": 3,
+    "skills": 25,
+    "teach_skills": 4,
+    "learn_skills": 2,
+    "swap_requests": 2,
+    "messages": 3,
+    "audio_messages": 0,
+    "notebooks": 2,
+    "sketches": 2,
+    "reports": 0,
+    "blocked_users": 1,
+    "notifications": 1,
+    "admins": 1
+  }
+}
